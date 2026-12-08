@@ -1,0 +1,10 @@
+# 语言统计的本地缓存，运行时自动重建
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统自带垃圾
+.DS_Store
+Thumbs.db
